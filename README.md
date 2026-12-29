@@ -46,10 +46,11 @@ O **LaminaLab** armazena todos os dados exclusivamente no dispositivo — perfil
 
 ## 📸 Demonstração
 
-<div align="center">
-  <img src="<img width="941" height="1672" alt="LaminaLab_ Precisão no Laboratório" src="https://github.com/user-attachments/assets/453de4e7-c01a-42f9-ad30-f7833d35845c" />" alt="LaminaLab" width="250" />&nbsp;&nbsp;&nbsp;<img src="URL_IMG_2" alt="LaminaLab" width="250" />
-</div>
-<img width="941" height="1672" alt="LaminaLab_ Protocolos para Laboratório" src="https://github.com/user-attachments/assets/31a3933a-91c6-4bcb-a974-4392945e9c72" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/453de4e7-c01a-42f9-ad30-f7833d35845c" width="250" alt="LaminaLab - Demonstração 1" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/31a3933a-91c6-4bcb-a974-4392945e9c72" width="250" alt="LaminaLab - Demonstração 2" />
+</p>
 
 ---
 
