@@ -64,7 +64,7 @@ Se você tiver dúvidas, sugestões ou precisar de suporte técnico, entre em co
 
 ## ⚖️ Links Importantes
 
-* [Política de Privacidade](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/privacy)
+* [Política de Privacidade](https://github.com/matheus33967/LaminaLab/blob/main/privacy.md)
 * [Termos de Uso](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/termos)
 * [Validação do AdMob (app-ads.txt)](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/app-ads.txt)
 
