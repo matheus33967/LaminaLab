@@ -47,8 +47,9 @@ O **LaminaLab** armazena todos os dados exclusivamente no dispositivo — perfil
 ## 📸 Demonstração
 
 <div align="center">
-  <img src="URL_IMG_1" alt="LaminaLab" width="250" />&nbsp;&nbsp;&nbsp;<img src="URL_IMG_2" alt="LaminaLab" width="250" />
+  <img src="<img width="941" height="1672" alt="LaminaLab_ Precisão no Laboratório" src="https://github.com/user-attachments/assets/453de4e7-c01a-42f9-ad30-f7833d35845c" />" alt="LaminaLab" width="250" />&nbsp;&nbsp;&nbsp;<img src="URL_IMG_2" alt="LaminaLab" width="250" />
 </div>
+<img width="941" height="1672" alt="LaminaLab_ Protocolos para Laboratório" src="https://github.com/user-attachments/assets/31a3933a-91c6-4bcb-a974-4392945e9c72" />
 
 ---
 
@@ -63,9 +64,9 @@ Se você tiver dúvidas, sugestões ou precisar de suporte técnico, entre em co
 ---
 
 ## ⚖️ Links Importantes
+* [Política de Privacidade](https://matheus33967.github.io/LaminaLab/privacy)
+* [Termos de Uso](https://matheus33967.github.io/LaminaLab/termos)
+* [Validação do AdMob (app-ads.txt)](https://matheus33967.github.io/LaminaLab/app-ads.txt)
 
-* [Política de Privacidade](https://github.com/matheus33967/LaminaLab/blob/main/privacy.md)
-* [Termos de Uso](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/termos)
-* [Validação do AdMob (app-ads.txt)](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/app-ads.txt)
+https://matheus33967.github.io/LaminaLab/app-ads.txt
 
-https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/app-ads.txt
